@@ -775,7 +775,7 @@ Reset drive totals	重置本次行程统计
 Scan page: control unit	扫描页面：控制单元
 CELLS	电芯
 Cells	电芯
-Drive	行程
+Drive	C365 驾驶仪表
 THIS DRIVE	本次行程
 This drive	本次行程
 CHARGE	充电
@@ -1680,3 +1680,91 @@ Hybrid Eco	混合动力节能
 Hybrid Comfort	混合动力舒适
 Electric Individual	纯电个性化
 Sport Boost	运动增强
+911	911
+A style replaces the map in the middle. Side gauges stay.	主题会替换中间的地图区域，保留两侧仪表。
+AMG C	AMG C
+AMG S	AMG S
+Accent colour	强调色
+Alpine	Alpine
+Amber	琥珀色
+Arc	弧形
+Aston	Aston Martin
+Bar	条形
+Barlow	Barlow
+Bentley	Bentley
+Black	黑色
+Bold	粗体
+Bugatti	Bugatti
+Camera	摄像头
+Camera beep	测速摄像头提示音
+Camera test	测试测速摄像头提示
+Chevron	箭形
+Cluster	仪表
+Colour	颜色
+Colours	配色
+Corner	边角
+Cyan	青色
+Date	日期
+Drive toward a camera	驶向测速摄像头
+Dual	双表
+F Dial	F 型表盘
+Ferrari	Ferrari
+Flash at redline	达到转速红线时闪烁
+Font	字体
+Ford GT	Ford GT
+From	起始值
+GT-R	GT-R
+Green	绿色
+HUD	抬头显示
+Halo	光环
+Horizon	横向
+Ice	冰蓝
+Jesko	Jesko
+Lambo	Lamborghini
+Light	细体
+Lights	灯带
+M2 D	M2 D
+Magenta	品红色
+McLaren	McLaren
+Needle	指针
+Night	夜间
+Numbers	数字
+Octane	辛烷值
+Offset	偏移
+Orange	橙色
+Orbit	环绕
+Pagani	Pagani
+Page	页码
+Pods	分体式
+Position	位置
+Projection	仪表投影
+Projection font	投影字体
+Projection height	投影高度
+Projection size	投影尺寸
+Red	红色
+Redline colour	红线颜色
+Reset trip	重置本次行程
+Rimac	Rimac
+Ring	环形
+Round	圆形
+Settings: size, height, font, colours, redline	可设置大小、高度、字体、颜色和转速红线
+Size	尺寸
+Speed, gear, oil and coolant, and the trip since you opened the app	显示车速、挡位、机油与冷却液温度及本次行程数据。
+Split	分割
+Stack	堆叠
+Steps	阶梯形
+Stock	原车样式
+Stock cluster	原车仪表
+TRIP	本次行程
+Tape	滚动刻度
+Text colour	文字颜色
+Type R	Type R
+Vette	Corvette
+Where	显示位置
+White	白色
+Wing	翼形
+cameras	测速摄像头
+frames	帧
+none	无
+Нажми OK	按「确认」
+Там просят нажать OK ещё раз	请再按一次「确认」
